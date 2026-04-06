@@ -1,0 +1,28 @@
+language: "en-US"
+reviews:
+  profile: "assertive"        # chill | assertive — assertive = more detailed, opinionated
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false                 # turns off the fun haiku in summaries
+  review_status: true
+  collapse_walkthrough: false
+  path_instructions:
+    - path: "**/*.ts"
+      instructions: |
+        Be very descriptive about potential bugs and edge cases.
+        Always flag missing error handling.
+        Point out any security concerns in detail.
+    - path: "**/*.tsx"
+      instructions: |
+        Be very descriptive about potential bugs and edge cases.
+        Always flag missing error handling.
+        Point out any security concerns in detail.
+        Point out components that are not reusable.
+        Point out duplicated components which can be turned into reusable ones.
+        Point out props drilling, component nesting, large components (which are more than 500 lines).
+        Point out tight coupling which can lead to hard to maintain and test code.
+  auto_review:
+    enabled: true
+    drafts: false
+chat:
+  auto_reply: true
